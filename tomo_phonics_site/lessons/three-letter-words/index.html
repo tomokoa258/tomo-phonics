@@ -34,8 +34,8 @@ const pauseIcon=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H
 const words=['pan','rat','jet','hen','kit','fix','job','top','mug','rub'];
 const hotspots={};
 words.forEach((word,i)=>{const p=3+i*2;hotspots[p]=[[word,80,46]];hotspots[p+1]=[[word,62,42]]});
-hotspots[23]=[['pan',43,44],['rat',43,56],['jet',43,68],['hen',43,80],['kit',43,92],['fix',88,44],['job',88,56],['top',88,68],['mug',88,80],['rub',88,92]];
-const STORAGE_KEY='study-mate-three-letter-words-layout-v1';
+hotspots[23]=[['pan',45.48,42.9],['rat',44.21,53.53],['jet',43.89,65.11],['hen',45.29,75.93],['kit',43.9,87.1],['fix',89.33,43.56],['job',89.97,54.06],['top',90.12,65.3],['mug',91.2,76.85],['rub',90.11,87.13]];
+const STORAGE_KEY='study-mate-three-letter-words-layout-v2';
 let saved={};try{saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}')}catch(_){}
 const slidesEl=document.getElementById('slides'),nav=document.getElementById('nav'),counter=document.getElementById('counter');
 const editToggle=document.getElementById('editToggle'),saveBtn=document.getElementById('saveLayout'),resetBtn=document.getElementById('resetLayout'),copyBtn=document.getElementById('copyLayout'),toast=document.getElementById('toast');let current=1,editMode=false,drag=null;
