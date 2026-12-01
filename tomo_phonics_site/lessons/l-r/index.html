@@ -41,40 +41,32 @@
 <header><div class="topbar"><div class="brand">Study Mate <small>フォニックス｜l & r</small></div><div class="nav" id="nav"></div></div></header>
 <main>
   <p class="hint">Canvaから書き出した完成スライドをそのまま表示しています。単語練習・聞き分けページの青い 🔊 ボタンで発音を確認できます。</p>
-  <div class="editbar">
-    <button id="editToggle" class="primary">位置を編集</button>
-    <button id="saveLayout" disabled>位置を保存</button>
-    <button id="resetLayout" disabled>初期位置に戻す</button>
-    <button id="copyLayout" disabled>配置データをコピー</button>
-  </div>
-  <div class="edit-note">編集モード中：青いスピーカーボタンをドラッグして移動できます。</div>
 <section id="slides"></section>
   <div class="controls"><button id="prev">← 前へ</button><div class="counter" id="counter"></div><button id="next">次へ →</button></div>
 </main>
-<div class="toast" id="toast"></div>
 <footer>© Study Mate</footer>
 <script>
 const playIcon=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 16.5 12zm0-8.5v2.06A8 8 0 0 1 20 12a8 8 0 0 1-3.5 6.44v2.06A10 10 0 0 0 22 12a10 10 0 0 0-5.5-8.5z"/></svg>`;
 const pauseIcon=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>`;
 const hotspots={
   4:[
-    ['love',54.0,39.8],['lemon',55.0,53.0],['lake',54.0,67.0],['look',54.0,80.5]
+    ['love',54.3,41.6],['lemon',57.8,55.57],['lake',54.3,68.7],['look',55.02,82.09]
   ],
   5:[
-    ['girl',52.5,39.8],['towel',55.0,53.0],['people',58.0,67.0],['feel',52.5,80.5]
+    ['girl',54.04,41.55],['towel',57.85,55.18],['people',60.64,69.09],['feel',54.7,81.97]
   ],
   7:[
-    ['red',53.5,39.8],['room',54.0,53.0],['right',54.5,67.0],['radio',55.0,80.5]
+    ['red',51.06,41.89],['room',54.25,55.45],['right',53.57,68.91],['radio',54.35,82.29]
   ],
   8:[
-    ['history',56.5,39.8],['average',57.5,53.0],['different',60.5,67.0],['parent',57.0,80.5]
+    ['history',59.89,43.33],['average',61.66,56.19],['different',63.53,71.43],['parent',59.54,83.63]
   ],
   10:[
-    ['play',45.5,28.5],['pray',63.0,28.5],
-    ['alive',45.5,42.0],['arrive',63.0,42.0],
-    ['low',45.5,55.5],['row',63.0,55.5],
-    ['long',45.5,69.0],['wrong',63.0,69.0],
-    ['lice',45.5,82.5],['rice',63.0,82.5]
+    ['play',44.03,28.98],['pray',63.27,29.08],
+    ['alive',44.02,41.56],['arrive',64.98,41.93],
+    ['low',44.14,54.71],['row',62.05,55.09],
+    ['long',43.8,69.06],['wrong',66.21,68.75],
+    ['lice',43.99,81.3],['rice',62.09,81.73]
   ],
   11:[
     ['play',46.0,53.0],['pray',78.0,53.0]
