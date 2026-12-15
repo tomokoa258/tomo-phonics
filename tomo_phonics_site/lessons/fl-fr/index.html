@@ -33,12 +33,12 @@ const pageCount=10;
 const playIcon=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 4V5L7 9H3zm13.5 3a4.5 4.5 0 0 0-2.5-4.03v8.06A4.5 4.5 0 0 0 16.5 12zm0-8.5v2.06A8 8 0 0 1 20 12a8 8 0 0 1-3.5 6.44v2.06A10 10 0 0 0 22 12a10 10 0 0 0-5.5-8.5z"/></svg>`;
 const pauseIcon=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>`;
 const hotspots={
-  3:[['flip',54,39],['flash',91,39],['flame',54,53],['flag',91,53],['float',54,67],['flamingo',91,67],['flower',54,81],['flute',91,81]],
-  5:[['fries',54,39],['France',91,39],['friend',54,53],['fruits',91,53],['frog',54,67],['freeze',91,67],['fresh',54,81],['Friday',91,81]],
-  7:[['flame',45,40],['frame',78,40],['fly',45,56],['fry',78,56],['flee',45,72],['free',78,72]],
-  8:[['flame',44,53],['frame',82,53]],
-  9:[['fly',44,53],['fry',82,53]],
-  10:[['flee',44,53],['free',82,53]]
+  3:[['flip',52.69,40.66],['flash',92.69,40.82],['flame',56.57,54.32],['flag',91.2,55.31],['float',55.19,67.82],['flamingo',96.85,63.54],['flower',58.06,81.48],['flute',92.5,81.48]],
+  5:[['fries',54.44,40.82],['France',96.76,41.65],['friend',57.5,54.49],['fruits',94.26,54.49],['frog',54.26,68.48],['freeze',95.83,68.31],['fresh',55.65,81.48],['Friday',96.02,81.15]],
+  7:[['flame',45.83,40.49],['frame',69.72,40.49],['fly',40.09,55.64],['fry',63.7,55.31],['flee',42.59,70.45],['free',66.11,71.11]],
+  8:[['flame',45.19,51.85],['frame',83.7,52.02]],
+  9:[['fly',44,53],['fry',74.72,51.85]],
+  10:[['flee',44,53],['free',81.11,52.18]]
 };
 const STORAGE_KEY='study-mate-fl-fr-layout-v1';
 let saved={};try{saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}')}catch(_){}
